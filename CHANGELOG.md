@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Genaya Partner Program to Affiliate programs and networks (suggested by its owner; terms checked on the program page 2026-11-30).
+
 ## 2026-10-18
 
 - First version: 55 verified passive income sources in 10 categories.
