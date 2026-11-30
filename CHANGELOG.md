@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Marquorum to Affiliates.
+
 ## 2026-10-18
 
 - First version: 55 verified passive income sources in 10 categories.
