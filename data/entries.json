@@ -62,5 +62,14 @@
 
   {"name":"Interactive Brokers","url":"https://www.interactivebrokers.com","submit":"https://www.interactivebrokers.com","category":"investing","cost":"Free account (commissions/fees per trade)","description":"Global broker for the assets behind most long-term passive income portfolios: dividend stocks, index ETFs and bonds. The 'passive' part is the dividends and interest, which are never guaranteed. Capital at risk: markets fall as well as rise.","verified":"2026-10-18"},
   {"name":"Mintos","url":"https://www.mintos.com","submit":"https://www.mintos.com/en/","category":"investing","cost":"Free (no order/custody fees on stocks/ETFs)","description":"European platform for investing in loans, bonds, ETFs and real estate with small amounts. Mintos itself warns that capital is at risk and returns aren't guaranteed; loans in particular carry borrower default risk. No order, custody or withdrawal fees on stock and ETF investing.","verified":"2026-10-18"},
-  {"name":"Fundrise","url":"https://fundrise.com","submit":"https://fundrise.com","category":"investing","cost":"US investors (0.15% advisory + fund fees)","description":"Private real-estate and private-market investing for US investors, with low minimums and a 0.15% advisory fee. Real estate is illiquid: your money is committed for years and returns are not guaranteed.","verified":"2026-10-18"}
+  {"name":"Fundrise","url":"https://fundrise.com","submit":"https://fundrise.com","category":"investing","cost":"US investors (0.15% advisory + fund fees)","description":"Private real-estate and private-market investing for US investors, with low minimums and a 0.15% advisory fee. Real estate is illiquid: your money is committed for years and returns are not guaranteed.","verified":"2026-10-18"},
+  {
+    "name": "Tour-drivers.com Affiliate Program",
+    "url": "https://tour-drivers.com/affiliate-program/",
+    "submit": "https://tour-drivers.com/influencers/",
+    "category": "affiliates",
+    "cost": "Free",
+    "description": "Earn 5% commission on eligible completed scheduled private-driver bookings. Travel creators, bloggers and affiliate marketers can apply for free.",
+    "verified": "2026-12-18"
+  }
 ]

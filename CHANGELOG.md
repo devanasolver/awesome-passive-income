@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Tour-drivers.com Affiliate Program; official program and signup pages checked 2026-12-18.
+
 ## 2026-10-18
 
 - First version: 55 verified passive income sources in 10 categories.
