@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added DanceLogo to the affiliate programs.
+
 ## 2026-10-18
 
 - First version: 55 verified passive income sources in 10 categories.
