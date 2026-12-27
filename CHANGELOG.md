@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Bitpont to Affiliates with its wallet requirements and fee-based referral terms.
+
 ## 2026-10-18
 
 - First version: 55 verified passive income sources in 10 categories.
